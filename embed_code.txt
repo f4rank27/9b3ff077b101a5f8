@@ -1,0 +1,9 @@
+Video URL:
+https://f4rank27.github.io/player/?list=https://raw.githubusercontent.com/f4rank27/9b3ff077b101a5f8/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://f4rank27.github.io/player/?list=https://raw.githubusercontent.com/f4rank27/9b3ff077b101a5f8/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.dizzyhost.tech/subtitles/2e1c558e0ea5fe6201df02a28aeb2d4a.ass
+  - eng (Toonworld4all.me): https://user-images.dizzyhost.tech/subtitles/75e9c37a0521cda343de18ad920ba122.srt
